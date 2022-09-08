@@ -1,4 +1,7 @@
-The whole system is based on server-client architecture. This allows easy usablity and integration without multi accelaration devices and extra resource consumption. The macro architecture is shown below:
+The whole system is based on server-client architecture. This allows easy usablity and integration without multi accelaration devices and extra resource consumption.
+
+## Macro Architecture
+The macro architecture is shown below:
 
 ![Stream Classification Macro Architecture](https://github.com/codeadeel/Stream-Classification/raw/main/MarkDown-Data/macro_architecture.jpg)
 
@@ -12,6 +15,7 @@ The above macro architecture is based on following pointers:
 * Output resources will be loaded by **Stream Classification Inference Server**, and server will be ready for inference.
 * Multiple clients can connect to a single server for inference in ***batched mode***, using GRPC.
 
+## Micro Architecture
 The micro architecture is also shown below:
 
 ![Stream Classification Micro Architecture](https://github.com/codeadeel/Stream-Classification/raw/main/MarkDown-Data/micro_architecture.jpg)
