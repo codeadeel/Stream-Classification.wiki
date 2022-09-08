@@ -3,7 +3,7 @@ The whole system is based on server-client architecture. This allows easy usabli
 ## Macro Architecture
 The macro architecture is shown below:
 
-![Stream Classification Macro Architecture](https://github.com/codeadeel/Stream-Classification/raw/main/MarkDown-Data/macro_architecture.jpg)
+![Stream Classification Macro Architecture][macro architecture]
 
 The above macro architecture is based on following pointers:
 
@@ -18,7 +18,7 @@ The above macro architecture is based on following pointers:
 ## Micro Architecture
 The micro architecture is also shown below:
 
-![Stream Classification Micro Architecture](https://github.com/codeadeel/Stream-Classification/raw/main/MarkDown-Data/micro_architecture.jpg)
+![Stream Classification Micro Architecture][micro architecture]
 
 The above micro architecture is based on follwoing pointer:
 
@@ -31,3 +31,6 @@ The above micro architecture is based on follwoing pointer:
 * Classification results will be computed on the basis of temporal probabilities.
 * Results are returned to respective client using request handler.
 * Request handler on the client side, processes results and make it ready for utilization.
+
+[macro architecture]: https://github.com/codeadeel/Stream-Classification/raw/main/MarkDown-Data/macro_architecture.jpg
+[micro architecture]: https://github.com/codeadeel/Stream-Classification/raw/main/MarkDown-Data/micro_architecture.jpg
