@@ -18,4 +18,6 @@ The finetuning for the model is done on Pakistani news channel dataset. Finetuni
 
 Confusion Matrix after finetuning was computed as below:
 
-![Confusion Matrix](https://github.com/codeadeel/Stream-Classification/raw/main/MarkDown-Data/convnext_model_Confusion_Matrix.png)
+![Confusion Matrix][sc confusion]
+
+[sc confusion]: https://github.com/codeadeel/Stream-Classification/raw/main/MarkDown-Data/convnext_model_Confusion_Matrix.png
