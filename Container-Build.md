@@ -52,7 +52,7 @@ docker run --rm -it \
 ```
 
 ### Annotation Based File Processor
-Annotation based file processor is used to convert video file into training data, against given annotation file. [***More on annotation file format***](https://github.com/codeadeel/Stream-Classification/blob/main/Trainer/README.md). To build the container, following command can be used:
+Annotation based file processor is used to convert video file into training data, against given annotation file. [***More on annotation file format***][annotation file format]. To build the container, following command can be used:
 
 ```bash
 docker build -t stream_classification:processor -f Processor .
@@ -196,3 +196,5 @@ docker run --rm -it \
     -p [ Optional: Your Port to Expose ]:80 \
     stream_classification:video_client_rtsp [ Your Arguments ]
 ```
+
+[annotation file format]: https://github.com/codeadeel/Stream-Classification/blob/main/Trainer/README.md
