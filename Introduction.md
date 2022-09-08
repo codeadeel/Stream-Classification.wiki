@@ -1,0 +1,7 @@
+The subject repository is responsible for Stream Classification. Final classification is concluded on the basis of temporal probabilities & implemented as server-client architecture. Currently three classes can be classified using subject archiecture.
+
+* Advertisement
+* News
+* Program
+
+The model used in this architecture is ***ConvNext-Tiny***, finetuned using ***Pytorch*** framework for Pakistani news channels.
