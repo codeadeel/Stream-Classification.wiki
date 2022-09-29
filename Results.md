@@ -1,7 +1,7 @@
 The finetuning for the model is done on Pakistani news channel dataset. Finetuning results are given below:
 
 | Parameters | Values |
-|:----------:|:------:|
+|:----------|:------:|
 | Training Epochs | 3 |
 | Learning Rate | 0.0001 |
 | Batch Size | 64 |
